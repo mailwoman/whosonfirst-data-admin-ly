@@ -9,6 +9,18 @@
     "geom:bbox":"13.561,26.61561,13.561,26.61561",
     "geom:latitude":26.61561,
     "geom:longitude":13.561,
+    "gn:admin1_code":"84",
+    "gn:asciiname":"Nazlah",
+    "gn:country_code":"LY",
+    "gn:dem":460,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11828264,
+    "gn:latitude":26.61561,
+    "gn:longitude":13.561,
+    "gn:modification_date":"2018-03-10",
+    "gn:name":"Nazlah",
+    "gn:timezone":"Africa/Tripoli",
     "iso:country":"LY",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85673669 (Wadi al Hayaa), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11828264: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11828264"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895041447,
-    "wof:lastmodified":1795735132,
+    "wof:lastmodified":1795932864,
     "wof:name":"Nazlah",
     "wof:parent_id":85673669,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"23.35691,32.14617,23.35691,32.14617",
     "geom:latitude":32.14617,
     "geom:longitude":23.35691,
+    "gn:admin1_code":"70",
+    "gn:asciiname":"Al Ghazalah",
+    "gn:country_code":"LY",
+    "gn:dem":41,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11867582,
+    "gn:latitude":32.14617,
+    "gn:longitude":23.35691,
+    "gn:modification_date":"2018-05-12",
+    "gn:name":"Al Ghaz\u0101lah",
+    "gn:timezone":"Africa/Tripoli",
     "iso:country":"LY",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85673665 (Al Butnan), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11867582: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11867582"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895041452,
-    "wof:lastmodified":1795735132,
+    "wof:lastmodified":1795932864,
     "wof:name":"Al Ghaz\u0101lah",
     "wof:parent_id":85673665,
     "wof:placetype":"locality",

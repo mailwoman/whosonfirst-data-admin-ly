@@ -9,7 +9,19 @@
     "geom:bbox":"11.8436,31.84637,11.8436,31.84637",
     "geom:latitude":31.84637,
     "geom:longitude":11.8436,
+    "gn:admin1_code":"80",
+    "gn:asciiname":"Ar-Rahaibat",
+    "gn:country_code":"LY",
+    "gn:dem":574,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12687312,
+    "gn:latitude":31.84637,
+    "gn:longitude":11.8436,
+    "gn:modification_date":"2023-12-21",
+    "gn:name":"Ar-Ra\u1e25a\u012bb\u0101t",
     "gn:population":9989,
+    "gn:timezone":"Africa/Tripoli",
     "iso:country":"LY",
     "mailwoman:sources":[
         {
@@ -30,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85673615 (Mizdah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12687312: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12687312"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +71,7 @@
         }
     ],
     "wof:id":9895041466,
-    "wof:lastmodified":1795735132,
+    "wof:lastmodified":1795932864,
     "wof:name":"Ar-Ra\u1e25a\u012bb\u0101t",
     "wof:parent_id":85673615,
     "wof:placetype":"locality",

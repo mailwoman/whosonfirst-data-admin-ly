@@ -9,7 +9,19 @@
     "geom:bbox":"12.84234,32.74572,12.84234,32.74572",
     "geom:latitude":32.74572,
     "geom:longitude":12.84234,
+    "gn:admin1_code":"68",
+    "gn:asciiname":"Qarquzah",
+    "gn:country_code":"LY",
+    "gn:dem":41,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12687305,
+    "gn:latitude":32.74572,
+    "gn:longitude":12.84234,
+    "gn:modification_date":"2023-12-21",
+    "gn:name":"Qarq\u016bzah",
     "gn:population":17350,
+    "gn:timezone":"Africa/Tripoli",
     "iso:country":"LY",
     "mailwoman:sources":[
         {
@@ -30,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85673605 (Al Jifarah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12687305: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12687305"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +71,7 @@
         }
     ],
     "wof:id":9895041461,
-    "wof:lastmodified":1795735132,
+    "wof:lastmodified":1795932864,
     "wof:name":"Qarq\u016bzah",
     "wof:parent_id":85673605,
     "wof:placetype":"locality",

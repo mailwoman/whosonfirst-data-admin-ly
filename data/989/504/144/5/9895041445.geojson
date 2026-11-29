@@ -9,6 +9,18 @@
     "geom:bbox":"12.81707,26.58755,12.81707,26.58755",
     "geom:latitude":26.58755,
     "geom:longitude":12.81707,
+    "gn:admin1_code":"84",
+    "gn:asciiname":"Ad Disah",
+    "gn:country_code":"LY",
+    "gn:dem":466,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11814204,
+    "gn:latitude":26.58755,
+    "gn:longitude":12.81707,
+    "gn:modification_date":"2018-02-08",
+    "gn:name":"Ad D\u012bsah",
+    "gn:timezone":"Africa/Tripoli",
     "iso:country":"LY",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85673669 (Wadi al Hayaa), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11814204: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11814204"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895041445,
-    "wof:lastmodified":1795735132,
+    "wof:lastmodified":1795932864,
     "wof:name":"Ad D\u012bsah",
     "wof:parent_id":85673669,
     "wof:placetype":"locality",
