@@ -9,6 +9,17 @@
     "geom:bbox":"12.40871,32.75783,12.40871,32.75783",
     "geom:latitude":32.75783,
     "geom:longitude":12.40871,
+    "gn:asciiname":"Al Zramga",
+    "gn:country_code":"LY",
+    "gn:dem":5,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11961846,
+    "gn:latitude":32.75783,
+    "gn:longitude":12.40871,
+    "gn:modification_date":"2019-04-06",
+    "gn:name":"Al Zramga",
+    "gn:timezone":"Africa/Tripoli",
     "iso:country":"LY",
     "mailwoman:sources":[
         {
@@ -29,6 +40,11 @@
         {
             "citation":"The hierarchy of WOF region 85673607 (An Nuqat al Khams), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11961846: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11961846"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +69,7 @@
         }
     ],
     "wof:id":9895041454,
-    "wof:lastmodified":1795735132,
+    "wof:lastmodified":1795932864,
     "wof:name":"Al Zramga",
     "wof:parent_id":85673607,
     "wof:placetype":"locality",

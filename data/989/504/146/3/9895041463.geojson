@@ -9,7 +9,19 @@
     "geom:bbox":"25.04999,31.60968,25.04999,31.60968",
     "geom:latitude":31.60968,
     "geom:longitude":25.04999,
+    "gn:admin1_code":"79",
+    "gn:asciiname":"Umm Sa'ad",
+    "gn:country_code":"LY",
+    "gn:dem":189,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12687307,
+    "gn:latitude":31.60968,
+    "gn:longitude":25.04999,
+    "gn:modification_date":"2023-12-21",
+    "gn:name":"Umm S\u0101'ad",
     "gn:population":8614,
+    "gn:timezone":"Africa/Tripoli",
     "iso:country":"LY",
     "mailwoman:sources":[
         {
@@ -30,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85673665 (Al Butnan), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12687307: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12687307"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +71,7 @@
         }
     ],
     "wof:id":9895041463,
-    "wof:lastmodified":1795735132,
+    "wof:lastmodified":1795932864,
     "wof:name":"Umm S\u0101'ad",
     "wof:parent_id":85673665,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"19.9856,31.85668,19.9856,31.85668",
     "geom:latitude":31.85668,
     "geom:longitude":19.9856,
+    "gn:admin1_code":"69",
+    "gn:asciiname":"Qaryat al Barrani",
+    "gn:country_code":"LY",
+    "gn:dem":18,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":2213945,
+    "gn:latitude":31.85668,
+    "gn:longitude":19.9856,
+    "gn:modification_date":"2017-12-06",
+    "gn:name":"Qaryat al Barr\u0101n\u012b",
+    "gn:timezone":"Africa/Tripoli",
     "iso:country":"LY",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85673635 (Benghazi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 2213945: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/2213945"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895041436,
-    "wof:lastmodified":1795735132,
+    "wof:lastmodified":1795932864,
     "wof:name":"Qaryat al Barr\u0101n\u012b",
     "wof:parent_id":85673635,
     "wof:placetype":"locality",

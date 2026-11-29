@@ -9,7 +9,19 @@
     "geom:bbox":"13.55744,26.09502,13.55744,26.09502",
     "geom:latitude":26.09502,
     "geom:longitude":13.55744,
+    "gn:admin1_code":"73",
+    "gn:asciiname":"Wadi 'Utbah",
+    "gn:country_code":"LY",
+    "gn:dem":491,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12687308,
+    "gn:latitude":26.09502,
+    "gn:longitude":13.55744,
+    "gn:modification_date":"2023-12-21",
+    "gn:name":"W\u0101d\u012b 'Utbah",
     "gn:population":16746,
+    "gn:timezone":"Africa/Tripoli",
     "iso:country":"LY",
     "mailwoman:sources":[
         {
@@ -30,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85673589 (Murzuq), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12687308: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12687308"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +71,7 @@
         }
     ],
     "wof:id":9895041464,
-    "wof:lastmodified":1795735132,
+    "wof:lastmodified":1795932864,
     "wof:name":"W\u0101d\u012b 'Utbah",
     "wof:parent_id":85673589,
     "wof:placetype":"locality",

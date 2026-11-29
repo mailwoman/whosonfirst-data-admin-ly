@@ -9,6 +9,18 @@
     "geom:bbox":"15.03875,32.01634,15.03875,32.01634",
     "geom:latitude":32.01634,
     "geom:longitude":15.03875,
+    "gn:admin1_code":"72",
+    "gn:asciiname":"Malluk",
+    "gn:country_code":"LY",
+    "gn:dem":21,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11869850,
+    "gn:latitude":32.01634,
+    "gn:longitude":15.03875,
+    "gn:modification_date":"2018-07-06",
+    "gn:name":"Mall\u016bk",
+    "gn:timezone":"Africa/Tripoli",
     "iso:country":"LY",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85673593 (Misratah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11869850: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11869850"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895041453,
-    "wof:lastmodified":1795735132,
+    "wof:lastmodified":1795932864,
     "wof:name":"Mall\u016bk",
     "wof:parent_id":85673593,
     "wof:placetype":"locality",
