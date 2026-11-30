@@ -15,6 +15,13 @@
     "lbl:longitude":21.862169,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 7602388: \"Shahhat\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/7602388"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -223,6 +230,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
+        "gn:id":7602388,
         "wd:id":"Q2217718"
     },
     "wof:country":"LY",
@@ -237,7 +245,7 @@
         }
     ],
     "wof:id":1141907447,
-    "wof:lastmodified":1690938893,
+    "wof:lastmodified":1796066469,
     "wof:name":"Shahhat",
     "wof:parent_id":85673627,
     "wof:placetype":"locality",

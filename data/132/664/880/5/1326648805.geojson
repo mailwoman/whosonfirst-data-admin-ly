@@ -26,6 +26,13 @@
     "lbl:bbox":"14.01933,32.56597,14.05933,32.60597",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 12687313: \"Msal\u0101tah\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/12687313"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +52,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2219746
+        "gn:id":12687313
     },
     "wof:country":"LY",
     "wof:geomhash":"5aac79976ca2ec59be2a2113a1144664",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1326648805,
-    "wof:lastmodified":1566599209,
+    "wof:lastmodified":1796066469,
     "wof:name":"Al Qasabat",
     "wof:parent_id":85673575,
     "wof:placetype":"locality",
